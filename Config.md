@@ -11,7 +11,7 @@ Default char, enabled for servers that are not in All_char (IF THE SERVER IS NOT
 
 ```python
 Chats_servers = {'Server1': 'chat_id1', 
-            'Server1': 'chat_id2'}
+            'Server2': 'chat_id2'}
 ```
 A dictionary with Discord server names and their channels represented as IDs where the bot will communicate.
 
