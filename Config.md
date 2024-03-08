@@ -7,7 +7,7 @@ Dictionary with char characters bots, where keys are server names and values are
 ```python
 Default_char = 'CHAR'
 ```
-Default char, enabled for servers that are not in All_char
+Default char, enabled for servers that are not in All_char (IF THE SERVER IS NOT IN All_char, THE BOT WILL NOT SEND MESSAGES IN IT ON ITS OWN)
 
 ```python
 Chats_servers = {'Server1': 'chat_id1', 
