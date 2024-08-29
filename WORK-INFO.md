@@ -17,7 +17,7 @@
 ```python
 @bot.command()
 async def server(ctx):
-    server_name = [ctx.guild.name](https://ctx.guild.name/) 
+    server_name = ctx.guild.name
     await ctx.message.reply(server_name)
 ```
 ### Параметры
