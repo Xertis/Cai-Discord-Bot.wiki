@@ -33,9 +33,10 @@ DEFAULT = {
 - DIS_PREFIX: префикс команд для Discord.
 - TARGET_WORDS: список целевых слов, которые будут цензурироваться.
 - MAX_MESSAGES: максимальное количество сообщений в одной упаковке.
-
+```python
 DIS_TOKEN = "YOUR_DISCORD_TOKEN"
 CAI_TOKEN = "YOUR_CAI_TOKEN"
 DIS_PREFIX = ">>"
 TARGET_WORDS = ['A', 'B', 'C', 'A', 'B', 'C', 'A', 'B', 'C', 'A']
 MAX_MESSAGES = 15
+```
