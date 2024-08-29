@@ -6,7 +6,7 @@
 - discord_chat: идентификатор Discord чата.
 
 ▎Пример конфигурации
-
+```python
 DATA = {
     "MY_SERVER": {
         "char": "CHAR1",
@@ -14,16 +14,16 @@ DATA = {
         "discord_chat": "DCHAT1"
     }
 }
-
+```
 
 ▎DEFAULT
 Значения по умолчанию для параметров char и cai_chat:
-
+```python
 DEFAULT = {
     "char": "CHAR",
     "cai_chat": "CHAT"
 }
-
+```
 
 ▎Токены и параметры
 Необходимо указать токены для работы с API:
