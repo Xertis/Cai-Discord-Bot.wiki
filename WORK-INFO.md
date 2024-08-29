@@ -35,10 +35,10 @@ async def server(ctx):
 ```python
 @bot.command()
 async def send(ctx, *, message):
-    server_name = [ctx.guild.name](https://ctx.guild.name/) 
-    user_name = [ctx.author.name](https://ctx.author.name/) 
+    server_name = ctx.guild.name
+    user_name = ctx.author.name
     try:
-        await ctx.message.reply(await Cai(message, server_name, user_name)) 
+        await ctx.message.reply(await Cai(message, server_name, user_name))
     except Exception as e:
         print(e)
 ```
