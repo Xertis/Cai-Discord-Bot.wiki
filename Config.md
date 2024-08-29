@@ -1,23 +1,41 @@
-```python
-All_char = {'Server1': 'CHAR1', 
-            'Server2': 'CHAR2'}
-```
-Dictionary with char characters bots, where keys are server names and values are char.
+▎DATA
+В секции DATA описаны все сервера, которые подключены к боту, каждый сервер имеет следующие параметры:
 
-```python
-Default_char = 'CHAR'
-```
-Default char, enabled for servers that are not in All_char (IF THE SERVER IS NOT IN All_char, THE BOT WILL NOT SEND MESSAGES IN IT ON ITS OWN)
+- char: идентификатор персонажа.
+- cai_chat: идентификатор чата CAI.
+- discord_chat: идентификатор Discord чата.
 
-```python
-Chats_servers = {'Server1': 'chat_id1', 
-            'Server2': 'chat_id2'}
-```
-A dictionary with Discord server names and their channels represented as IDs where the bot will communicate.
+▎Пример конфигурации
 
-```python
-Max_message = 5
-```
-The maximum packet size of messages, upon reaching which the bot will send messages to Characterai
+DATA = {
+    "MY_SERVER": {
+        "char": "CHAR1",
+        "cai_chat": "CHAT1",
+        "discord_chat": "DCHAT1"
+    }
+}
 
 
+▎DEFAULT
+Значения по умолчанию для параметров char и cai_chat:
+
+DEFAULT = {
+    "char": "CHAR",
+    "cai_chat": "CHAT"
+}
+
+
+▎Токены и параметры
+Необходимо указать токены для работы с API:
+
+- DIS_TOKEN: токен для Discord.
+- CAI_TOKEN: токен для CAI.
+- DIS_PREFIX: префикс команд для Discord.
+- TARGET_WORDS: список целевых слов, которые будут цензурироваться.
+- MAX_MESSAGES: максимальное количество сообщений в одной упаковке.
+
+DIS_TOKEN = "YOUR_DISCORD_TOKEN"
+CAI_TOKEN = "YOUR_CAI_TOKEN"
+DIS_PREFIX = ">>"
+TARGET_WORDS = ['A', 'B', 'C', 'A', 'B', 'C', 'A', 'B', 'C', 'A']
+MAX_MESSAGES = 15
