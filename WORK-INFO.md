@@ -12,12 +12,12 @@
 Команда server возвращает название текущего сервера (гильдии), в котором была вызвана команда.
 
 ### Использование
-python
+```python
 @bot.command()
 async def server(ctx):
     server_name = [ctx.guild.name](https://ctx.guild.name/) 
     await ctx.message.reply(server_name)
-
+```
 ### Параметры
 - ctx: Контекст команды, содержащий информацию о сообщении, канале и сервере.
 
@@ -32,7 +32,7 @@ async def server(ctx):
 Команда send отправляет сообщение, обрабатывая его с помощью функции Cai, и возвращает ответ в чат.
 
 ### Использование
-python
+```python
 @bot.command()
 async def send(ctx, *, message):
     server_name = [ctx.guild.name](https://ctx.guild.name/) 
@@ -41,7 +41,7 @@ async def send(ctx, *, message):
         await ctx.message.reply(await Cai(message, server_name, user_name)) 
     except Exception as e:
         print(e)
-
+```
 ### Параметры
 - ctx: Контекст команды.
 - message: Сообщение, которое нужно отправить и обработать.
