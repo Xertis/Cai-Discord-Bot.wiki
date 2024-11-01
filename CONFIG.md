@@ -31,7 +31,7 @@ DEFAULT = {
 - CAI_TOKEN: токен для CAI.
 - DIS_PREFIX: префикс команд для Discord.
 - TARGET_WORDS: список целевых слов, которые будут цензурироваться.
-- MAX_MESSAGES: максимальное количество сообщений в одной упаковке.
+- MAX_MESSAGES: максимальное количество сообщений в одном паке.
 ```python
 DIS_TOKEN = "YOUR_DISCORD_TOKEN"
 CAI_TOKEN = "YOUR_CAI_TOKEN"
